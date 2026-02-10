@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  showcase:
+    build: .
+    container_name: frontend-showcase
+    ports:
+      - "3000:80"
+    volumes:
+      - ./src:/app/src
+    environment:
+      - NODE_ENV=production
